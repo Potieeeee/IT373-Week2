@@ -1,0 +1,13 @@
+Environment Checklist
+
+	python version : Python 3.13.7
+	
+	venv active : (.venv) PS C:\Users\hp\desktop\IT373-Week1-Django-Basic>
+
+	django version : 5.2.6
+
+	runserver working : Starting development server at http://127.0.0.1:8000/
+
+	git remote : origin  https://github.com/Potieeeee/IT373-Week1-Django-Basic.git (fetch)
+		           origin  https://github.com/Potieeeee/IT373-Week1-Django-Basic.git (push)
+	
